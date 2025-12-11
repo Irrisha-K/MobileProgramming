@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+
+    <TextView
+        android:id="@+id/tvCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fragments"
+        android:textSize="30sp"
+        />
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:id="@+id/fragmentContainer"
+        />
+
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Heyy"-->
+<!--        android:textSize="50sp"-->
+<!--        android:textStyle="italic"-->
+<!--        />-->
+
+<!--    <TextView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="what's up?"-->
+<!--        android:textSize="50sp"-->
+<!--        android:textStyle="italic"-->
+
+<!--        />-->
+
+<!--    <Button-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Button 1"-->
+<!--        android:background="@color/teal_700"-->
+<!--        android:textColor="@color/white"-->
+<!--        android:textSize="30sp"-->
+<!--        android:layout_marginBottom="16dp"-->
+<!--        />-->
+<!--    <Button-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Button 2"-->
+<!--        android:background="@color/teal_700"-->
+<!--        android:textColor="@color/white"-->
+<!--        android:textSize="30sp"-->
+<!--        />-->
+<!--    <EditText-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:minHeight="60dp"-->
+<!--        android:hint="Enter your name"-->
+<!--        android:inputType="textPersonName"-->
+<!--        android:layout_marginBottom="10dp"-->
+<!--        android:padding="12dp"-->
+<!--        />-->
+<!--    <CheckBox-->
+<!--        android:id="@+id/checkboxAgree"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="I agree to the terms and conditions"-->
+<!--        android:textSize="16sp"-->
+<!--        android:layout_marginTop="10dp"-->
+<!--        />-->
+
+<!--    <RadioGroup-->
+<!--        android:id="@+id/radioGroup"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginBottom="10dp"-->
+<!--        android:orientation="horizontal">-->
+
+<!--        <RadioButton-->
+<!--            android:id="@+id/radioMale"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Male" />-->
+
+<!--        <RadioButton-->
+<!--            android:id="@+id/radioFemale"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Female" />-->
+<!--    </RadioGroup>-->
+
+<!--    <Spinner-->
+<!--        android:id="@+id/spinnerCountry"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginBottom="10dp"-->
+<!--        android:entries="@array/country_list"-->
+<!--        android:minHeight="48dp"-->
+<!--        android:padding="8dp" />-->
+
+<!--    <ImageView-->
+<!--        android:id="@+id/imageExample"-->
+<!--        android:layout_width="150dp"-->
+<!--        android:layout_height="150dp"-->
+<!--        android:layout_gravity="center"-->
+<!--        android:layout_marginBottom="10dp"-->
+<!--        android:contentDescription="Example for image"-->
+<!--        android:src="@mipmap/ic_launcher" />-->
+
+<!--    <ProgressBar-->
+<!--        android:id="@+id/progressBar"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_gravity="center"-->
+<!--        />-->
+<!--    <ListView-->
+<!--        android:id="@+id/listViewExample"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="300dp"-->
+<!--        android:dividerHeight="1dp"-->
+<!--        android:background="#f2f2f2"-->
+<!--        android:layout_marginTop="10dp"-->
+<!--        android:entries="@array/cake_list"-->
+<!--        />-->
+
+
+
+
+
+<!--    <TextView-->
+<!--        android:id="@+id/texts"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Colors"-->
+<!--        android:textSize="50sp"-->
+<!--        android:textColor="@color/black"-->
+<!--        />-->
+<!--    <Button-->
+<!--        android:id="@+id/btnRed"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="red"-->
+<!--        />-->
+<!--    <Button-->
+<!--        android:id="@+id/btnGray"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="gray"-->
+<!--        />-->
+<!--    <Button-->
+<!--        android:id="@+id/btnBlue"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="blue"-->
+<!--        />-->
+<!--    <EditText-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:hint="Enter your full name"-->
+<!--        />-->
+<!--    <Button-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:id="@+id/submit"-->
+<!--        android:text="Submit"-->
+<!--        />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/btnadd"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="+"-->
+<!--        />-->
+<!--    <Button-->
+<!--        android:id="@+id/btnsub"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="-"-->
+<!--        />-->
+<!--    <TextView-->
+<!--        android:id="@+id/result"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="0"-->
+<!--        android:textSize="40sp"-->
+<!--        android:textColor="@color/black"-->
+<!--        />-->
+
+
+<!--    <Button-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="second activity"-->
+<!--        android:onClick="openSecondActivity"-->
+<!--        />-->
+
+</LinearLayout>
+</ScrollView>

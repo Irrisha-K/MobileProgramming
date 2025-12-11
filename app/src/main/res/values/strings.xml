@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string-array name="country_list">
+        <item>Nepal</item>
+        <item>India</item>
+        <item>China</item>
+        <item>Pakistan</item>
+        <item>Thailand</item>
+        <item>Philippines</item>
+    </string-array>
+    <string-array name="cake_list">
+        <item>Chocolate</item>
+        <item>Vanilla</item>
+        <item>RedVelvet</item>
+        <item>Banana</item>
+        <item>MixedFruit</item>
+        <item>Strawberry</item>
+    </string-array>
+</resources>
